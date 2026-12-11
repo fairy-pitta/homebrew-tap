@@ -5,21 +5,21 @@
 class Portree < Formula
   desc "Git Worktree Server Manager"
   homepage "https://github.com/fairy-pitta/portree"
-  version "0.5.0"
+  version "0.5.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fairy-pitta/portree/releases/download/v0.5.0/portree_0.5.0_darwin_amd64.tar.gz"
-      sha256 "f796dcfb23b8c5d60b900303a1adb8819db17b54686fcc36eb36a05e6a48a3df"
+      url "https://github.com/fairy-pitta/portree/releases/download/v0.5.1/portree_0.5.1_darwin_amd64.tar.gz"
+      sha256 "339d08e90c2b14dd8123b5ebd2d5cd81bd361758d64b48fe043863a109cbb9ac"
 
       define_method(:install) do
         bin.install "portree"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fairy-pitta/portree/releases/download/v0.5.0/portree_0.5.0_darwin_arm64.tar.gz"
-      sha256 "a3b37fb9e538395717e5f65cca0de35965cae10b2080b49cdcc5efeffe4df456"
+      url "https://github.com/fairy-pitta/portree/releases/download/v0.5.1/portree_0.5.1_darwin_arm64.tar.gz"
+      sha256 "aa5451a4a4e6e4712bd8ef39580580428068594cc976f56b2be28331619e25f7"
 
       define_method(:install) do
         bin.install "portree"
@@ -29,15 +29,15 @@ class Portree < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fairy-pitta/portree/releases/download/v0.5.0/portree_0.5.0_linux_amd64.tar.gz"
-      sha256 "7cc4d949bef68ed51978145b494139bddfa1396203dd2197a76c9fc1cdb7c5d3"
+      url "https://github.com/fairy-pitta/portree/releases/download/v0.5.1/portree_0.5.1_linux_amd64.tar.gz"
+      sha256 "14cf61ca51f3794dddb5acb1fe21dcc2f82b6a036bfdf2ddc6ad3b3df5e41b4b"
       define_method(:install) do
         bin.install "portree"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fairy-pitta/portree/releases/download/v0.5.0/portree_0.5.0_linux_arm64.tar.gz"
-      sha256 "db1d393fb678bb38f329845396fcfdc4c8e30365787d8541e93bde8078ea9153"
+      url "https://github.com/fairy-pitta/portree/releases/download/v0.5.1/portree_0.5.1_linux_arm64.tar.gz"
+      sha256 "f8cf6ac02407cdd21a5f2096fe84a7546717158fee5b6ae057fbd9b76bf0db13"
       define_method(:install) do
         bin.install "portree"
       end
